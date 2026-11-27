@@ -1,0 +1,9 @@
+{
+  "TaskName": "nirs",
+  "SamplingFrequency": 7.8125,
+  "NIRSChannelCount": 36,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 2817.02,
+  "RecordingType": "continuous"
+}
