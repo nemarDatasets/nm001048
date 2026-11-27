@@ -1,0 +1,69 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Original Dataset Authors (see SourceDatasets)": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.23668/psycharchives.12527",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41598-023-39540-5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001048",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001048",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Dataset for: Shedding light on the prefrontal correlates of cognitive offloading: A functional near-infrared spectrosco-py study on the supportive effects of a personal knowledge assistant",
+  "license": "ODC-By-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "150 MB (27 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset examining prefrontal cortex correlates of cognitive offloading. The study investigates whether a personal knowledge assistant supports cognitive task performance and how this relates to prefrontal cortex activity measured with fNIRS. The data derive from the research data deposit in PsychArchives (Leibniz Institute for Psychology, ZPID; first author Christoph Geißler, 2023) accompanying the associated Scientific Reports publication (doi:10.1038/s41598-023-39540-5). Data were collected at the University of Trier with approval from the Ethik-Kommission des Senats der Universität Trier (decision 72/2018, 11.12.2018). Participants gave written informed consent to participation and to publication of anonymized data.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "cognitive offloading"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "personal knowledge assistant"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "source_hash": "d90921cb30de4913760b25b9282de5bf1bd086ce1871f693fecc7bdea04fc226"
+}
