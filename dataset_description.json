@@ -5,7 +5,8 @@
   "License": "ODC-By-1.0",
   "Version": "1.0.0",
   "Authors": [
-    "Original Dataset Authors (see SourceDatasets)"
+    "Christoph Geißler",
+    "Paula Gauselmann"
   ],
   "EthicsApprovals": [
     "Participants gave written informed consent to participation as well as publication of anonymized data before examination. The study was conducted in accordance with the Declaration of Helsinki (World Medical Association, 2003). Furthermore, the local ethical review committee at the University of Trier (Ethik-Kommission des Senats der Universität Trier) evaluated and approved the study (Decision to motion 72/2018, 11.12.2018). (pmc:PMC10457398 (doi:10.1038/s41598-023-39540-5))"
