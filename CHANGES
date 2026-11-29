@@ -1,4 +1,11 @@
+1.0.2 2026-11-29
+  - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history; dated entries that had no version number are now listed under a version. No change description was removed.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.0).
+  - README rewritten from the PsychArchives record and the paper: what was recorded, participants, task, device and montage, files, processing, licence, ethics and citation (it was a short stub).
+  - No data file changed.
+
+1.0.1 2026-11-28
+  - (2026-11-28) Optode positions added from the probe.optodes table of the release's NIRS-toolbox objects (3-D, mm, as stored; frame not named by the release): SNIRF probe/sourcePos3D and detectorPos3D, optodes.tsv, coordsystem.json. Signal data, time, measurement lists and events are unchanged.
+
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (ODC-By-1.0, verified ethics, privacy-sanitized).
-2026-11-28
-  - Optode positions added from the probe.optodes table of the release's NIRS-toolbox objects (3-D, mm, as stored; frame not named by the release): SNIRF probe/sourcePos3D and detectorPos3D, optodes.tsv, coordsystem.json. Signal data, time, measurement lists and events are unchanged.
