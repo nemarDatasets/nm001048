@@ -1,8 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Dataset for: Shedding light on the prefrontal correlates of cognitive offloading: A functional near-infrared spectrosco-py study on the supportive effects of a personal knowledge assistant",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 26 adults who solved modular arithmetic problems after facts gathered in a web inquiry were either saved or deleted by a personal knowledge assistant (an interactive sidebar). The dataset supports investigation of the prefrontal correlates of cognitive offloading. It contains continuous-wave fNIRS recordings over the left and right dorsolateral prefrontal cortex, converted to BIDS-NIRS (SNIRF).",
+  "description": "Continuous-wave fNIRS recordings from 26 adults over the left and right dorsolateral prefrontal cortex while they solved modular arithmetic problems. Before each interruption, the facts collected in a web inquiry were either saved or deleted by a personal knowledge assistant (an interactive sidebar), which allowed the prefrontal correlates of cognitive offloading to be studied. The dataset is a BIDS-NIRS (SNIRF) copy of the fNIRS part of the original PsychArchives release.",
+  "methods_description": "Light intensity at 760 and 850 nm was recorded with a NIRSport (NIRx) system using 8 sources and 8 detectors in an NIRScaps 10-10 cap, giving 18 channels over prefrontal cortex. Sampling rate was 7.8125 Hz and each recording lasted 35 to 51 minutes. The design was within-subject, 2 (sidebar saved vs. deleted) x 2 (first vs. second inquiry), with trial order balanced across participants. Data were converted from NIRS Brain AnalyzIR toolbox objects to SNIRF.",
   "license": "ODC-By-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,13 +24,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "personal knowledge assistant"
-    },
-    {
       "term": "mental arithmetic"
     },
     {
-      "term": "memory"
+      "term": "personal knowledge assistant"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -64,10 +67,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRSport system (NIRx; 8 sources, 8 detectors, 760 and 850 nm, 18 channels) over dorsolateral prefrontal cortex at 7.81 Hz using NIRStar and a NIRScaps 10-10 cap. The within-subject 2x2 design crossed sidebar content (saved vs. deleted) with inquiry (first vs. second). Participants searched the web for facts, were interrupted by blocks of modular arithmetic, and then completed a fact sheet.",
-  "source_hash": "e1837b278da2e7d77a7fc0bddca7c608bdb33cc6cdc9e04ed4319f1fb0ae4b07"
+  "source_hash": "2f9759fa7c65ee8bcce106995bb43166737e339e080cc210ac528cc7393996aa"
 }
